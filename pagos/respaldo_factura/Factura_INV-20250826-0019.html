@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Factura INV-20250826-0019</title>
+    <style>
+        :root {
+            --color-primary: #4361ee;
+            --color-secondary: #3f37c9;
+            --color-accent: #4895ef;
+            --color-light: #f8f9fa;
+            --color-dark: #212529;
+            --color-success: #4cc9f0;
+            --color-danger: #f72585;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f7ff;
+            color: var(--color-dark);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .invoice-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        .invoice-header {
+            background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+            color: white;
+            padding: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .company-logo {
+            max-width: 120px;
+            filter: brightness(0) invert(1);
+        }
+        
+        .invoice-title {
+            text-align: right;
+        }
+        
+        .invoice-title h1 {
+            margin: 0;
+            font-size: 28px;
+            font-weight: 700;
+        }
+        
+        .invoice-body {
+            padding: 30px;
+        }
+        
+        .client-info, .invoice-details {
+            background-color: var(--color-light);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        
+        .section-title {
+            color: var(--color-primary);
+            margin-top: 0;
+            border-bottom: 2px solid var(--color-accent);
+            padding-bottom: 10px;
+            font-size: 20px;
+        }
+        
+        .products-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+        }
+        
+        .products-table th {
+            background-color: var(--color-primary);
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+        
+        .products-table td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .products-table tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        
+        .totals-table {
+            width: 300px;
+            margin-left: auto;
+            border-collapse: collapse;
+        }
+        
+        .totals-table td {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .totals-table tr:last-child td {
+            font-weight: bold;
+            font-size: 18px;
+            border-bottom: none;
+        }
+        
+        .invoice-footer {
+            background-color: var(--color-light);
+            padding: 20px 30px;
+            text-align: center;
+            border-top: 1px solid #ddd;
+        }
+        
+        .action-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            border-radius: 6px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn-primary {
+            background-color: var(--color-primary);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--color-secondary);
+            transform: translateY(-2px);
+        }
+        
+        .btn-secondary {
+            background-color: var(--color-light);
+            color: var(--color-dark);
+            border: 1px solid #ddd;
+        }
+        
+        .btn-secondary:hover {
+            background-color: #e9ecef;
+        }
+        
+        .text-center {
+            text-align: center;
+        }
+        
+        .text-right {
+            text-align: right;
+        }
+        
+        .mb-20 {
+            margin-bottom: 20px;
+        }
+        
+        .thank-you {
+            color: var(--color-primary);
+            font-size: 18px;
+            font-weight: 600;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="invoice-container">
+        <div class="invoice-header">
+            <div class="company-info">
+                <!-- <img src="logo.png" alt="Logo" class="company-logo"> -->
+                <h2>INNOVASPORT S.A. de C.V</h2>
+                <p>Av. Deportiva #123, San Salvador</p>
+                <p>+503 2121 2828 | ventas@innovasport.com</p>
+            </div>
+            <div class="invoice-title">
+                <h1>FACTURA</h1>
+                <p><strong>N°:</strong> INV-20250826-0019</p>
+                <p><strong>Fecha:</strong> 26/08/2025</p>
+            </div>
+        </div>
+        
+        <div class="invoice-body">
+            <div class="client-info">
+                <h3 class="section-title">Datos del Cliente</h3>
+                <p><strong>Inmer Geremias Flores Majano</strong></p>
+                <p><strong>Email:</strong> geremias@gmail.com</p>
+                <p><strong>Teléfono:</strong> 21212828</p>
+                <p><strong>Dirección:</strong> 10° Av Norte Calle Poniente 3 Casa</p>
+                <p><strong>Ciudad:</strong> Morazan, El Salvador</p>
+            </div>
+            
+            <h3 class="section-title">Detalles de la Compra</h3>
+            <table class="products-table">
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Precio Unitario</th>
+                        <th>Cantidad</th>
+                        <th>Subtotal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                                        <tr>
+                        <td>Pelota de Fútbol</td>
+                        <td>$29.99</td>
+                        <td>2</td>
+                        <td>$59.98</td>
+                    </tr>
+                                    </tbody>
+            </table>
+            
+            <table class="totals-table">
+                <tr>
+                    <td>Subtotal:</td>
+                    <td class="text-right">$50.98</td>
+                </tr>
+                <tr>
+                    <td>Envío:</td>
+                    <td class="text-right">$0.00</td>
+                </tr>
+                <tr>
+                    <td>IVA (13%):</td>
+                    <td class="text-right">$9.00</td>
+                </tr>
+                <tr>
+                    <td><strong>Total:</strong></td>
+                    <td class="text-right"><strong>$59.98</strong></td>
+                </tr>
+            </table>
+            
+            <div class="invoice-details mb-20">
+                <h3 class="section-title">Información de Pago</h3>
+                <p><strong>Método de pago:</strong> 
+                    Tarjeta de Crédito/Débito                </p>
+                <p><strong>Fecha de pago:</strong> 25/08/2025</p>
+                <p><strong>Estado del pedido:</strong> Pendiente</p>
+            </div>
+            
+            <p class="thank-you text-center">¡Gracias por su compra!</p>
+        </div>
+        
+        <div class="invoice-footer">
+            <p>INNOVASPORT S.A. de C.V - www.innovasport.com</p>
+            <p>RUT: 0614-271001-102-5</p>
+        </div>
+    </div>
+    
+    <div class="action-buttons">
+        <button onclick="window.print()" class="btn btn-primary">Imprimir Factura</button>
+        <a href="respaldo_factura/Factura_INV-20250826-0019.html" download="Factura_INV-20250826-0019.html" class="btn btn-secondary">Descargar Factura</a>
+        <a href="../index.php" class="btn btn-secondary">Volver al Menú</a>
+    </div>
+</body>
+</html>
